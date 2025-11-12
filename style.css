@@ -1,0 +1,117 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #B7E5CD;
+  color: #305669;
+}
+
+.top-bar {
+  background-color: #305669;
+  color: #B7E5CD;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+.top-bar .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.navbar a {
+  color: #B7E5CD;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+.navbar a:hover {
+  color: #C1785A;
+  text-decoration: underline;
+}
+
+.left-frame {
+  background-color: #8ABEB9;
+  padding: 15px;
+}
+.left-frame ul {
+  list-style-type: none;
+  padding: 0;
+}
+.left-frame li {
+  margin: 10px 0;
+}
+.left-frame a {
+  text-decoration: none;
+  color: #305669;
+  font-weight: bold;
+}
+.left-frame a:hover {
+  color: #C1785A;
+}
+
+.right-frame {
+  padding: 20px;
+  background-color: #B7E5CD;
+}
+
+.form-page {
+  padding: 30px;
+  text-align: center;
+}
+.form-box {
+  display: inline-block;
+  background: #8ABEB9;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #305669;
+}
+.form-box label {
+  display: block;
+  margin: 10px 0 5px;
+}
+.form-box input {
+  width: 250px;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+.btn-group {
+  margin-top: 15px;
+}
+.btn-group button {
+  background-color: #305669;
+  color: #B7E5CD;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+}
+.btn-group button:hover {
+  background-color: #C1785A;
+}
+
+.catalogue table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.catalogue th, .catalogue td {
+  border: 1px solid #305669;
+  padding: 10px;
+  text-align: center;
+}
+.catalogue th {
+  background-color: #305669;
+  color: #B7E5CD;
+}
+.catalogue button {
+  background-color: #C1785A;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.catalogue button:hover {
+  background-color: #305669;
+}
